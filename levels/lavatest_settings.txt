@@ -1,0 +1,12 @@
+Template: NONE
+WaveSpeed: 0.5434783
+WaveLength: 1
+WaveAmplitude: 1
+SecondWaveLength: 0.8913044
+SecondWaveAmplitude: 2
+Palette: 39
+EffectColorB: 18
+Effects: LethalWater-1-20-20, WaterLava-0-1090-452-FeatureScale:8-HeatRange:118.2607-HeatRate:1.239133-Brightness:1.706523-Opacity:1-SparkRise:1.304348-SparkSize:1, 
+PlacedObjects: WallLight><-40.06009><-31.18723><-5.000046~362~-40.06009~-31.18723~-37.99998~408~1414~3~1475~493~0.0326087~0.6195645~1~False~SkyColor~False~False~Always~Soft, ScalableLightSource><219.3329><604.89><100~50~FF0000~Custom~ForegroundLights~Always~0.1086956~Flat~False~638.0001^441~1,1, ScalableLightSource><177><188><100~50~FF0000~Custom~ForegroundLights~Always~0.1086956~Flat~False~638.0001^441~1,1, ScalableLightSource><1232><193><100~50~FF0000~Custom~ForegroundLights~Always~0.1086956~Flat~False~638.0001^441~1,1, ScalableLightSource><1244><679><100~50~FF0000~Custom~ForegroundLights~Always~0.1086956~Flat~False~638.0001^441~1,1, ScalableLightSource><716><458><100~50~FF0000~Custom~ForegroundLights~Always~0.1521739~Flat~False~638.0001^441~1,1, 
+FadePalette: 69, 0.6521734
+MorePalette0: 10, 0.4021736
