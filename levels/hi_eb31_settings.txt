@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Thunder
+Clouds: 0
+Palette: 678335
+EffectColorA: 5
+EffectColorB: 19
+Effects: Lightning-1-446-396, SunBlock-1-447-451, ElectricDeath-1-448-505, RGBElectricDeath-0-705-385-Green:207.8806-Blue:255-Red:27.71773, ElectricDeathIntensity-0-984-411-AddIntensityByRainCycle:True-FluxElectricDeath:True-MinIntensity:0.05434782-MaxIntensity:0.09782609-NomralIntensity:0.05434782-MinIntensityUseAddIntensityByRainCycle:True, CustomSkyAndLightBloom-0-349-187, ProjectedScanLines-1-20-20, SuperStructureProjector-1-30-30, 
+PlacedObjects: 
+AmbientSounds: OMNI><so_sfx-datatrans2.ogg><401.2946><269.3051><0.5><1, OMNI><so_sfx-datatones.ogg><403.1956><195.7083><0.7065216><1, OMNI><am_ind-50hz.ogg><391.9898><357.0503><0.5><1, OMNI><am_ind-factory02.ogg><384.8976><439.865><0.5><1, OMNI><mech active.wav><569.1926><439.8037><0.5><1, OMNI><am_ind-superstructure.ogg><757.1952><441.7065><0.5><1, OMNI><msc-flangepad.ogg><947.6106><446.3566><0.2826087><1, 
+FadePalette: 10, 0.5, 0.5, 0.5, 0.5
+RoomSpecificScriptActive: ON

@@ -1,0 +1,4 @@
+Template: NONE
+Palette: 10
+Effects: LightablePalette-0-20-20-PaletteID:4, 
+PlacedObjects: LightSource><635.9795><426.5511><1~Environment~413~211~50~86.60254~1~0~None~0~0, 

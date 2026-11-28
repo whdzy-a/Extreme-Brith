@@ -1,0 +1,7 @@
+Template: NONE
+Palette: 0
+EffectColorA: 11
+EffectColorB: 0
+Effects: LightRain-1-299-15, 
+PlacedObjects: 
+FadePalette: 10, 0.8043478, 0.804348, 0.804348, 0.804348, 0.804348
